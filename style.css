@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background: #f3f4f6;
+  color: #1f2937;
+  font-family: system-ui, sans-serif;
+}
+
+.counter {
+  width: min(100% - 2rem, 24rem);
+  padding: 2rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 1rem 2.5rem rgb(31 41 55 / 12%);
+  text-align: center;
+}
+
+.counter h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+#count {
+  margin: 1.5rem 0;
+  font-size: clamp(3rem, 15vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.controls button {
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.5rem;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.controls button:hover {
+  background: #1d4ed8;
+}
+
+.controls button:active {
+  transform: scale(0.96);
+}
+
+.controls button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
